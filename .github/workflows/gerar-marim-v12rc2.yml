@@ -23,7 +23,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $expected = '510C39C1CF3242607285DC70B225D1767F575B3B9DFA2B488DD24CA61D02EA08'
+          $expected = '19A9A7AAA77518F4DF0B4C2EB28443DC9B35A5290D45079996A8A6181EF21D20'
           $actual = (Get-FileHash -LiteralPath 'Marim-V12-RC2-LavaOrange.zip' -Algorithm SHA256).Hash
           if ($actual -ne $expected) { throw 'ZIP incorreto. Envie exatamente o arquivo V12-RC2 Lava Orange.' }
           Expand-Archive -LiteralPath Marim-V12-RC2-LavaOrange.zip -DestinationPath fonte -Force
